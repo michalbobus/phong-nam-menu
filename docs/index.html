@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phong Nam – menu po slovensky</title>
+<meta name="description" content="Neoficiálny slovenský preklad menu vietnamského bistra Phong Nam na Miletičke: 46 jedál s cenami, druhom mäsa, palivosťou a veľkosťou porcie.">
+<meta property="og:title" content="Phong Nam – menu po slovensky">
+<meta property="og:description" content="46 vietnamských jedál z Miletičky preložených do slovenčiny.">
+<meta property="og:image" content="img/90-18.jpg">
+<meta name="theme-color" content="#C2412D">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23F2B705'/%3E%3Ccircle cx='32' cy='32' r='22' fill='%23C2412D'/%3E%3Cpath d='M18 33h28a14 14 0 0 1-28 0z' fill='%23FFF6E5'/%3E%3Cpath d='M26 14l6 16M38 14l-4 16' stroke='%23FFF6E5' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FBF6EC; --surface:#FFFFFF; --surface-2:#F4ECDD; --line:#E7DCC8;
+  --ink:#2B1710; --ink-2:#6E5547; --brand:#C2412D; --brand-ink:#FFFFFF;
+  --gold:#F2B705; --gold-soft:#FCEFC4; --green:#3E8E5A;
+  --shadow:0 1px 2px rgba(43,23,16,.06),0 8px 24px rgba(43,23,16,.06);
+  --r:14px;
+  --c-polievka:#C2412D; --c-bun:#E08A1E; --c-wok:#7A3B22; --c-salat:#3E8E5A; --c-banhcuon:#C9A227; --c-predjedlo:#8C6A9E;
+}
+[data-tema="tmava"]{
+  --bg:#17100C; --surface:#21170F; --surface-2:#2B1F16; --line:#3A2B20;
+  --ink:#F7EDE2; --ink-2:#BFA897; --brand:#E8604A; --gold:#F2B705; --gold-soft:#3A2E12;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.3);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;transition:background .25s,color .25s}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.display{font-family:"Big Shoulders Display","Arial Narrow",sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.01em;line-height:.92;margin:0}
+
+/* navigácia */
+header.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
+header.nav.skrolovane{border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700}
+.logo-kruh{width:38px;height:38px;border-radius:50%;background:var(--gold);display:grid;place-items:center;flex:none}
+.logo-kruh span{width:28px;height:28px;border-radius:50%;background:#C2412D;display:grid;place-items:center;color:#FFF6E5;font:800 13px "Big Shoulders Display",sans-serif}
+.logo b{font-family:"Big Shoulders Display",sans-serif;font-size:24px;font-weight:800;letter-spacing:.02em;text-transform:uppercase}
+.logo small{color:var(--ink-2);font-weight:500;font-size:13px}
+.nav-odkazy{display:flex;gap:22px;margin-left:auto;font-size:14px;font-weight:500}
+.nav-odkazy a{text-decoration:none;color:var(--ink-2)}
+.nav-odkazy a:hover{color:var(--ink)}
+.ikona-btn{width:40px;height:40px;border-radius:50%;border:0;background:var(--surface-2);color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--brand);color:var(--brand-ink);text-decoration:none;font-weight:600;font-size:14px;padding:11px 18px;border-radius:10px;border:0;cursor:pointer}
+.btn.svetly{background:var(--surface);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+
+/* hero */
+.hero{padding:56px 0 40px;display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(64px,10vw,140px);line-height:1.08;color:var(--ink)}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:19px;color:var(--ink-2);max-width:520px;margin:26px 0 28px}
+.hero .akcie{display:flex;gap:12px;flex-wrap:wrap}
+.koláž{position:relative;height:460px}
+.koláž figure{position:absolute;margin:0;background:var(--surface);padding:10px 10px 14px;border-radius:12px;box-shadow:var(--shadow);width:58%;transition:transform .4s}
+.koláž figure img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+.koláž figcaption{font-size:12px;font-weight:600;margin-top:8px;display:flex;justify-content:space-between;color:var(--ink-2)}
+.koláž figcaption b{color:var(--ink)}
+.koláž .f1{left:0;top:40px;transform:rotate(-6deg)}
+.koláž .f2{left:22%;top:0;transform:rotate(2deg);z-index:2;width:62%}
+.koláž .f3{right:0;top:150px;transform:rotate(7deg)}
+.koláž:hover .f1{transform:rotate(-9deg) translateX(-10px)}
+.koláž:hover .f3{transform:rotate(10deg) translateX(10px)}
+.znacka{position:absolute;right:6%;bottom:8px;z-index:3;background:var(--brand);color:#fff;border-radius:12px;padding:14px 18px;box-shadow:var(--shadow);font-size:13px}
+.znacka b{display:block;font-size:15px;text-transform:uppercase;letter-spacing:.04em}
+
+/* prehľad */
+section{padding:56px 0}
+.hlavicka-sekcie{display:grid;grid-template-columns:1fr minmax(260px,420px);gap:32px;align-items:end;margin-bottom:28px}
+.hlavicka-sekcie h2{font-size:clamp(44px,6vw,72px)}
+.hlavicka-sekcie p{color:var(--ink-2);margin:0}
+.pruh{display:flex;height:14px;border-radius:7px;overflow:hidden;gap:3px;margin:16px 0 14px}
+.pruh i{display:block;height:100%;border-radius:3px;cursor:pointer;transition:opacity .2s}
+.pruh:hover i{opacity:.55}.pruh i:hover{opacity:1}
+.legenda{display:grid;grid-template-columns:repeat(6,1fr);gap:10px 20px;font-size:14px}
+.legenda button{all:unset;cursor:pointer;display:block;padding:4px 0}
+.legenda .bod{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:7px}
+.legenda small{display:block;color:var(--ink-2);padding-left:16px}
+.legenda b{font-weight:700}
+.rychle{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px}
+.karta-info{background:var(--surface);border-radius:var(--r);padding:20px;box-shadow:var(--shadow)}
+.karta-info .display{font-size:44px;color:var(--brand)}
+.karta-info p{margin:6px 0 0;color:var(--ink-2);font-size:14px}
+
+/* filtre */
+.ovladanie{position:sticky;top:68px;z-index:10;background:var(--bg);padding:14px 0;border-bottom:1px solid var(--line);margin-bottom:24px}
+.riadok-filtrov{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.hladat{flex:1 1 240px;display:flex;align-items:center;gap:8px;background:var(--surface);border-radius:10px;padding:0 14px;box-shadow:inset 0 0 0 1px var(--line)}
+.hladat input{all:unset;flex:1;padding:11px 0;font-size:15px;color:var(--ink)}
+.cip{border:0;background:var(--surface);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);border-radius:999px;padding:8px 14px;font:500 14px "Public Sans",sans-serif;cursor:pointer;white-space:nowrap}
+.cip[aria-pressed="true"]{background:var(--ink);color:var(--bg);box-shadow:none}
+select.cip{appearance:none;padding-right:30px;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 16px) 52%,calc(100% - 11px) 52%;background-size:5px 5px;background-repeat:no-repeat}
+.prepinac{display:flex;background:var(--surface-2);border-radius:10px;padding:3px}
+.prepinac button{border:0;background:transparent;color:var(--ink-2);padding:7px 12px;border-radius:8px;font:600 13px "Public Sans",sans-serif;cursor:pointer}
+.prepinac button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
+.pocet{font-size:14px;color:var(--ink-2);margin-top:10px}
+
+/* karty */
+.mriezka{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:20px}
+.jedlo{background:var(--surface);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;animation:zjav .35s both}
+.jedlo:hover{transform:translateY(-3px);box-shadow:0 2px 4px rgba(43,23,16,.08),0 16px 32px rgba(43,23,16,.12)}
+@keyframes zjav{from{opacity:0;transform:translateY(8px)}}
+.jedlo .obr{position:relative;aspect-ratio:4/3;background:var(--surface-2)}
+.jedlo .obr img{width:100%;height:100%;object-fit:cover;display:block}
+.cislo{position:absolute;left:12px;top:12px;background:var(--gold);color:#2B1710;font:800 22px/1 "Big Shoulders Display",sans-serif;padding:7px 10px 5px;border-radius:8px}
+.cena{position:absolute;right:12px;bottom:12px;background:var(--surface);color:var(--ink);font:800 24px/1 "Big Shoulders Display",sans-serif;padding:7px 11px 5px;border-radius:8px;box-shadow:var(--shadow)}
+.porcia-st{position:absolute;right:12px;top:12px;background:rgba(43,23,16,.75);color:#fff;font:700 12px "Public Sans",sans-serif;padding:5px 8px;border-radius:6px;letter-spacing:.04em}
+.jedlo .telo{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.jedlo .orig{font-size:13px;font-weight:600;color:var(--brand);letter-spacing:.02em}
+.jedlo h3{margin:0;font-size:18px;line-height:1.25}
+.jedlo .popis{margin:0;color:var(--ink-2);font-size:14px}
+.stitky{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:10px}
+.stitok{font-size:12px;font-weight:600;padding:4px 9px;border-radius:999px;background:var(--surface-2);color:var(--ink)}
+.stitok.typ{color:#fff}
+.stitok.pozor{background:var(--gold-soft);color:var(--ink)}
+.chili{letter-spacing:-2px}
+
+/* tabuľka */
+.tab-obal{overflow-x:auto;background:var(--surface);border-radius:var(--r);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:900px}
+th{position:sticky;top:0;background:var(--surface-2);text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-2);padding:12px 12px;cursor:pointer;white-space:nowrap}
+td{padding:10px 12px;border-top:1px solid var(--line);vertical-align:top}
+td.c{font:800 20px/1 "Big Shoulders Display",sans-serif;color:var(--brand)}
+td.cn{font-weight:700;white-space:nowrap}
+td .mini{width:64px;height:48px;object-fit:cover;border-radius:6px;display:block}
+td small{color:var(--ink-2)}
+tr:hover td{background:color-mix(in srgb,var(--gold) 8%,transparent)}
+
+/* info */
+.info-mriezka{display:grid;grid-template-columns:1.2fr 1fr;gap:20px}
+.slovnik{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.slovnik div{background:var(--surface);border-radius:10px;padding:12px 14px;box-shadow:var(--shadow)}
+.slovnik b{display:block;font-family:"Big Shoulders Display",sans-serif;font-size:24px;font-weight:800;color:var(--brand)}
+.slovnik span{font-size:14px;color:var(--ink-2)}
+.podnik{background:#C2412D;color:#FFF6E5;border-radius:var(--r);padding:28px;display:flex;flex-direction:column;gap:14px}
+.podnik h3{font-size:44px}
+.podnik dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;margin:0;font-size:15px}
+.podnik dt{opacity:.75}
+.podnik dd{margin:0;font-weight:600}
+.podnik .akcie{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto}
+.podnik .btn{background:#FFF6E5;color:#C2412D}
+.tipy{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+.tip{background:var(--surface);border-radius:var(--r);padding:20px;box-shadow:var(--shadow)}
+.tip h4{margin:0 0 6px;font:800 26px/1 "Big Shoulders Display",sans-serif;text-transform:uppercase}
+.tip p{margin:0;color:var(--ink-2);font-size:14px}
+.tip a{color:var(--brand);font-weight:600;text-decoration:none}
+
+footer{padding:48px 0 64px;border-top:1px solid var(--line);color:var(--ink-2);font-size:14px}
+footer .display{font-size:clamp(56px,9vw,120px);color:var(--ink);margin-bottom:18px}
+.prazdne{padding:60px 0;text-align:center;color:var(--ink-2)}
+
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;padding-top:28px}
+  .koláž{height:330px}
+  .hlavicka-sekcie,.info-mriezka{grid-template-columns:1fr}
+  .legenda{grid-template-columns:repeat(3,1fr)}
+  .rychle{grid-template-columns:repeat(2,1fr)}
+  .tipy{grid-template-columns:1fr}
+  .nav-odkazy{display:none}
+  .nav .ikona-btn{margin-left:auto}
+}
+@media (max-width:520px){
+  .wrap{padding:0 16px}
+  .logo small{display:none}
+  .koláž{height:260px}
+  .mriezka{grid-template-columns:1fr}
+  .nav .btn{display:none}
+  .logo b{white-space:nowrap}
+  .ovladanie{position:static}
+  #typy,.riadok-filtrov.volby{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-16px;padding-right:16px}
+  #typy::-webkit-scrollbar,.riadok-filtrov.volby::-webkit-scrollbar{display:none}
+  .hladat{flex-basis:100%}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="#">
+      <span class="logo-kruh"><span>PN</span></span>
+      <b>Phong Nam</b><small>menu po slovensky</small>
+    </a>
+    <nav class="nav-odkazy">
+      <a href="#prehlad">Prehľad</a>
+      <a href="#menu">Menu</a>
+      <a href="#slovnik">Slovníček</a>
+      <a href="#podnik">Kde a kedy</a>
+    </nav>
+    <button class="ikona-btn" id="tema" aria-label="Prepnúť tmavý režim" title="Tmavý režim">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+    <a class="btn" href="#menu">Otvoriť menu</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div>
+      <h1 class="display">Phở.<br>Bún.<br><em>Bánh cuốn.</em></h1>
+      <p class="lead">Celé menu vietnamského bistra Phong Nam z trhoviska na Miletičke, preložené do slovenčiny. Pri každom jedle je druh mäsa, palivosť a odhad, aký veľký tanier ťa čaká.</p>
+      <div class="akcie">
+        <a class="btn" href="#menu">Prezrieť 46 jedál ↓</a>
+        <a class="btn svetly" href="#slovnik">Slovníček</a>
+      </div>
+    </div>
+    <div class="koláž" aria-hidden="true">
+      <figure class="f1"><img src="img/38-05.jpg" alt=""><figcaption><b>Phở bò</b><span>č. 38</span></figcaption></figure>
+      <figure class="f2"><img src="img/90-18.jpg" alt=""><figcaption><b>Bún bò Nam Bộ</b><span>č. 90</span></figcaption></figure>
+      <figure class="f3"><img src="img/168-39.jpg" alt=""><figcaption><b>Bò lúc lắc</b><span>č. 168</span></figcaption></figure>
+      <div class="znacka"><b>Neoficiálny preklad</b>podľa fotiek menu, 16. 11. 2026</div>
+    </div>
+  </div>
+
+  <section id="prehlad">
+    <div class="wrap">
+      <div class="hlavicka-sekcie">
+        <h2 class="display">Čo varia.<br>Koľko to stojí.</h2>
+        <p>Rozdelenie menu podľa druhu jedla. Klikni na farbu a menu sa vyfiltruje.</p>
+      </div>
+      <strong>Menu v skratke</strong>
+      <div class="pruh" id="pruh"></div>
+      <div class="legenda" id="legenda"></div>
+      <div class="rychle" id="rychle"></div>
+    </div>
+  </section>
+
+  <section id="menu" style="padding-top:8px">
+    <div class="wrap">
+      <div class="hlavicka-sekcie">
+        <h2 class="display">Celé menu.</h2>
+        <p>Číslo hovor pri pulte. Otáznik (?) znamená, že názov alebo cena sa z fotky nedali spoľahlivo prečítať.</p>
+      </div>
+    </div>
+    <div class="ovladanie">
+      <div class="wrap">
+        <label class="hladat" style="margin-bottom:10px">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input id="hladat" type="search" placeholder="Hľadaj: kačica, krevety, 90, phở…" autocomplete="off">
+          </label>
+        <div class="riadok-filtrov volby">
+          <select class="cip" id="maso" aria-label="Mäso">
+            <option value="">Každé mäso</option>
+            <option value="hovädzie">Hovädzie</option>
+            <option value="bravčové">Bravčové</option>
+            <option value="kuracie">Kuracie</option>
+            <option value="kačica">Kačica</option>
+            <option value="krevety">Krevety</option>
+            <option value="ryba">Ryba</option>
+            <option value="bez mäsa">Bez mäsa</option>
+          </select>
+          <select class="cip" id="porcia" aria-label="Porcia">
+            <option value="">Každá porcia</option>
+            <option value="S">S – predjedlo</option>
+            <option value="M">M – normálny obed</option>
+            <option value="L">L – veľká misa</option>
+            <option value="XL">XL – obrovský tanier</option>
+          </select>
+          <select class="cip" id="triedit" aria-label="Triediť">
+            <option value="c">Podľa čísla</option>
+            <option value="cena">Od najlacnejšieho</option>
+            <option value="-cena">Od najdrahšieho</option>
+          </select>
+          <div class="prepinac" role="group" aria-label="Zobrazenie">
+            <button id="v-karty" aria-pressed="true">Karty</button>
+            <button id="v-tabulka" aria-pressed="false">Tabuľka</button>
+          </div>
+        </div>
+        <div class="riadok-filtrov" id="typy" style="margin-top:10px"></div>
+        <div class="pocet" id="pocet"></div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div id="vysledky"></div>
+    </div>
+  </section>
+
+  <section id="slovnik">
+    <div class="wrap">
+      <div class="hlavicka-sekcie">
+        <h2 class="display">Čítaj menu<br>ako domáci.</h2>
+        <p>Vietnamské názvy sú poskladané zo slov. Stačí poznať pár z nich.</p>
+      </div>
+      <div class="info-mriezka">
+        <div class="slovnik" id="slovnik-mriezka"></div>
+        <div class="podnik" id="podnik">
+          <h3 class="display">Kde a kedy</h3>
+          <dl>
+            <dt>Adresa</dt><dd>Trhovisko Miletičova, Bratislava-Ružinov</dd>
+            <dt>Otvorené</dt><dd>Po–Pi 9:00–19:00<br>So 9:00–17:00<br>Ne zatvorené</dd>
+            <dt>Telefón</dt><dd><a href="tel:+421949349128">+421 949 349 128</a></dd>
+            <dt>Platba</dt><dd>Podľa recenzií len v hotovosti, maj pri sebe peniaze</dd>
+          </dl>
+          <div class="akcie">
+            <a class="btn" href="https://www.instagram.com/phongnambistro/" target="_blank" rel="noopener">Instagram ↗</a>
+            <a class="btn" href="https://www.facebook.com/phongnambistro" target="_blank" rel="noopener">Facebook ↗</a>
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Phong+Nam+Mileti%C4%8Dova+Bratislava" target="_blank" rel="noopener">Mapa ↗</a>
+          </div>
+        </div>
+      </div>
+      <div class="tipy">
+        <div class="tip"><h4>Veľký hlad</h4><p>Č. <a href="#" data-c="195">195</a>, <a href="#" data-c="150">150</a>, <a href="#" data-c="199">199</a> alebo restované hovädzie s ryžou (č. 11, 77, 132, 152, 168).</p></div>
+        <div class="tip"><h4>Obed do 12 €</h4><p>Phở č. <a href="#" data-c="38">38</a> alebo <a href="#" data-c="39">39</a>, a tiež č. <a href="#" data-c="90">90</a>, <a href="#" data-c="91">91</a> a <a href="#" data-c="84">84</a>.</p></div>
+        <div class="tip"><h4>Bez mäsa</h4><p>Č. <a href="#" data-c="15">15</a>, <a href="#" data-c="133">133</a>, <a href="#" data-c="135">135</a>. Pri objednávke vylúč rybaciu omáčku.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="display">Chutí ti?</div>
+    <p>Neoficiálny preklad podľa fotiek menu na stene bistra zo 16. 11. 2026. Ceny a ponuka sa môžu zmeniť, platí to, čo je na stene. Stránka nie je prevádzkovaná podnikom Phong Nam. Obrázky jedál sú výrezy z fotiek menu.</p>
+    <p>Odhad porcie vychádza z ceny a z fotky (S do 9,5 €, M 9–11 €, L 12–14 €, XL od 15 €). Palivosť: 0 = nepálivé, 1 = jemne; čili a sriracha sú na pulte.</p>
+  </div>
+</footer>
+
+<script>
+const TYPY = {
+  polievka:  {n:"Polievky",       f:"var(--c-polievka)"},
+  bun:       {n:"Rezance bún",    f:"var(--c-bun)"},
+  wok:       {n:"Wok a ryža",     f:"var(--c-wok)"},
+  salat:     {n:"Šaláty",         f:"var(--c-salat)"},
+  banhcuon:  {n:"Ryžové rolky",   f:"var(--c-banhcuon)"},
+  predjedlo: {n:"Predjedlá",      f:"var(--c-predjedlo)"}
+};
+const SLOVNIK = [
+  ["phở","polievka s plochými rezancami"],["bún","tenké ryžové rezance"],["miến","sklené rezance"],
+  ["cơm","ryža"],["xào","restované na woku"],["nướng","grilované"],["trộn","miešané, bez vývaru"],
+  ["chua ngọt","sladkokyslé"],["bò","hovädzie"],["gà","kuracie"],["vịt / ngan","kačica"],
+  ["tôm","krevety"],["cá","ryba"],["chả","fašírka, karbonátok"],["đậu phụ","tofu"],["bánh cuốn","parené ryžové rolky"]
+];
+const stav = {q:"", maso:"", porcia:"", typ:"", triedit:"c", pohlad:"karty"};
+let JEDLA = [];
+const $ = s => document.querySelector(s);
+const cena = j => j.cena.toLocaleString("sk-SK",{minimumFractionDigits:j.cena%1?1:0}) + " €" + (j.cena_neista?" (?)":"");
+const chili = p => p==="0" ? "nepálivé" : `<span class="chili">${"🌶".repeat(parseInt(p.slice(-1)))}</span> ${p==="0–1"?"mierne":"jemne"}`;
+const cislo = j => j.poradie ?? (isNaN(parseInt(j.c)) ? 9999 : parseInt(j.c));
+const bezDiakritiky = s => s.normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/đ/g,"d").toLowerCase();
+const esc = s => s.replace(/[&<>"]/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[ch]));
+
+function filtrovane(){
+  const q = bezDiakritiky(stav.q.trim());
+  let r = JEDLA.filter(j =>
+    (!stav.typ || j.typ===stav.typ) &&
+    (!stav.porcia || j.porcia===stav.porcia) &&
+    (!stav.maso || j.maso.includes(stav.maso)) &&
+    (!q || bezDiakritiky([j.c,j.orig,j.sk,j.popis,j.maso].join(" ")).includes(q)));
+  const k = stav.triedit;
+  r.sort((a,b)=> k==="c" ? cislo(a)-cislo(b) : k==="cena" ? a.cena-b.cena : b.cena-a.cena);
+  return r;
+}
+
+function karta(j, i){
+  const t = TYPY[j.typ];
+  return `<article class="jedlo" style="animation-delay:${Math.min(i,12)*25}ms" id="j-${esc(j.c)}">
+    <div class="obr"><img src="${j.obrazok}" alt="${esc(j.sk)}" loading="lazy">
+      <span class="cislo">${j.c==="—"?"bez č.":"č. "+esc(j.c)}</span>
+      <span class="porcia-st">${j.porcia}</span>
+      <span class="cena">${cena(j)}</span></div>
+    <div class="telo">
+      <div class="orig">${esc(j.orig)}</div>
+      <h3>${esc(j.sk)}</h3>
+      <p class="popis">${esc(j.popis)}</p>
+      <div class="stitky">
+        <span class="stitok typ" style="background:${t.f}">${t.n}</span>
+        <span class="stitok">${esc(j.maso)}</span>
+        <span class="stitok">${chili(j.palivost)}</span>
+        ${j.pozn?`<span class="stitok pozor">${esc(j.pozn)}</span>`:""}
+      </div>
+    </div></article>`;
+}
+
+function tabulka(r){
+  return `<div class="tab-obal"><table><thead><tr>
+    <th></th><th>Č.</th><th>Pôvodný názov</th><th>Preklad a popis</th><th>Cena</th><th>Mäso</th><th>Palivosť</th><th>Porcia</th><th>Poznámka</th>
+  </tr></thead><tbody>${r.map(j=>`<tr>
+    <td><img class="mini" src="${j.obrazok}" alt="" loading="lazy"></td>
+    <td class="c">${esc(j.c)}</td><td>${esc(j.orig)}</td>
+    <td><b>${esc(j.sk)}</b><br><small>${esc(j.popis)}</small></td>
+    <td class="cn">${cena(j)}</td><td>${esc(j.maso)}</td><td>${j.palivost}</td><td>${j.porcia}</td><td><small>${esc(j.pozn)}</small></td>
+  </tr>`).join("")}</tbody></table></div>`;
+}
+
+function vykresli(){
+  const r = filtrovane();
+  $("#pocet").textContent = r.length===JEDLA.length ? `Všetkých ${r.length} jedál` : `Zobrazené ${r.length} z ${JEDLA.length} jedál`;
+  $("#vysledky").innerHTML = !r.length ? `<div class="prazdne">Nič sa nenašlo. Skús iné slovo alebo zruš filtre.</div>`
+    : stav.pohlad==="karty" ? `<div class="mriezka">${r.map(karta).join("")}</div>` : tabulka(r);
+  document.querySelectorAll("#typy .cip").forEach(b=>b.setAttribute("aria-pressed", b.dataset.typ===stav.typ));
+}
+
+function prehlad(){
+  const pocty = {}; JEDLA.forEach(j=>pocty[j.typ]=(pocty[j.typ]||0)+1);
+  const n = JEDLA.length;
+  $("#pruh").innerHTML = Object.keys(TYPY).map(t=>`<i style="flex:${pocty[t]||0};background:${TYPY[t].f}" title="${TYPY[t].n}: ${pocty[t]}" data-typ="${t}"></i>`).join("");
+  $("#legenda").innerHTML = Object.keys(TYPY).map(t=>{
+    const ceny = JEDLA.filter(j=>j.typ===t).map(j=>j.cena);
+    return `<button data-typ="${t}"><span class="bod" style="background:${TYPY[t].f}"></span>${TYPY[t].n}
+      <small><b>${pocty[t]}</b> ${pocty[t]>1&&pocty[t]<5?"jedlá":"jedál"} · ${Math.min(...ceny)===Math.max(...ceny) ? Math.min(...ceny).toLocaleString("sk-SK") : Math.min(...ceny).toLocaleString("sk-SK")+"–"+Math.max(...ceny).toLocaleString("sk-SK")} €</small></button>`;
+  }).join("");
+  const ceny = JEDLA.map(j=>j.cena).sort((a,b)=>a-b);
+  const median = ceny[Math.floor(n/2)];
+  const bezMasa = JEDLA.filter(j=>j.maso==="bez mäsa").length;
+  const xl = JEDLA.filter(j=>j.porcia==="XL").length;
+  $("#rychle").innerHTML = [
+    [n, "jedál na stene, väčšina s číslom"],
+    [ceny[0].toLocaleString("sk-SK")+"–"+ceny[n-1]+" €", "od kuracej phở po rolky s grilovaným hovädzím"],
+    [median.toLocaleString("sk-SK")+" €", "typická cena hlavného jedla"],
+    [xl, "obrovských tanierov za 15 € a viac"]
+  ].map(([a,b])=>`<div class="karta-info"><div class="display">${a}</div><p>${b}</p></div>`).join("");
+  $("#typy").innerHTML = `<button class="cip" data-typ="" aria-pressed="true">Všetko</button>` +
+    Object.keys(TYPY).map(t=>`<button class="cip" data-typ="${t}">${TYPY[t].n} <span style="opacity:.6">${pocty[t]}</span></button>`).join("");
+  $("#slovnik-mriezka").innerHTML = SLOVNIK.map(([v,s])=>`<div><b>${v}</b><span>${s}</span></div>`).join("");
+}
+
+function nastavTyp(t){ stav.typ = t; vykresli(); document.getElementById("menu").scrollIntoView(); }
+
+document.addEventListener("click", e=>{
+  const typ = e.target.closest("[data-typ]");
+  if (typ){ nastavTyp(typ.dataset.typ); return; }
+  const c = e.target.closest("[data-c]");
+  if (c){
+    e.preventDefault();
+    Object.assign(stav,{q:c.dataset.c,typ:"",maso:"",porcia:""});
+    $("#hladat").value = c.dataset.c; $("#maso").value=""; $("#porcia").value="";
+    vykresli(); document.getElementById("menu").scrollIntoView();
+  }
+});
+$("#hladat").addEventListener("input", e=>{ stav.q = e.target.value; vykresli(); });
+["maso","porcia","triedit"].forEach(id=>$("#"+id).addEventListener("change", e=>{ stav[id]=e.target.value; vykresli(); }));
+[["#v-karty","karty"],["#v-tabulka","tabulka"]].forEach(([s,p])=>$(s).addEventListener("click", ()=>{
+  stav.pohlad = p; $("#v-karty").setAttribute("aria-pressed",p==="karty"); $("#v-tabulka").setAttribute("aria-pressed",p==="tabulka"); vykresli();
+}));
+const tema = localStorage.getItem("tema") || (matchMedia("(prefers-color-scheme: dark)").matches ? "tmava" : "svetla");
+document.documentElement.dataset.tema = tema;
+$("#tema").addEventListener("click", ()=>{
+  const t = document.documentElement.dataset.tema==="tmava" ? "svetla" : "tmava";
+  document.documentElement.dataset.tema = t; localStorage.setItem("tema", t);
+});
+addEventListener("scroll", ()=>$("#nav").classList.toggle("skrolovane", scrollY>8), {passive:true});
+
+fetch("menu.json").then(r=>r.json()).then(d=>{ JEDLA = d.jedla; prehlad(); vykresli(); })
+  .catch(()=>{ $("#vysledky").innerHTML = `<div class="prazdne">Menu sa nepodarilo načítať.</div>`; });
+</script>
+</body>
+</html>

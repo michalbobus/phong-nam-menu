@@ -1,0 +1,936 @@
+{
+ "nazov": "Phong Nam Bistro – menu po slovensky",
+ "datum_fotiek": "2026-11-16",
+ "podnik": {
+  "adresa": "Trhovisko Miletičova, Bratislava-Ružinov",
+  "telefon": "+421 949 349 128",
+  "hodiny": "Po–Pi 9:00–19:00, So 9:00–17:00, Ne zatvorené",
+  "instagram": "https://www.instagram.com/phongnambistro/",
+  "facebook": "https://www.facebook.com/phongnambistro"
+ },
+ "jedla": [
+  {
+   "c": "04",
+   "orig": "Bún măng ngan (?)",
+   "sk": "Kačacia polievka s bambusom",
+   "popis": "Plátky kačice, ryžové rezance, bambusové výhonky, bylinky, čistý vývar",
+   "cena": 11,
+   "maso": "kačica",
+   "palivost": "0–1",
+   "porcia": "L",
+   "typ": "polievka",
+   "pozn": "Názov čiastočne nečitateľný",
+   "foto": [
+    "IMG_20261116_110627.jpg",
+    1065,
+    560,
+    1520,
+    1060
+   ],
+   "obrazok": "img/04-00.jpg"
+  },
+  {
+   "c": "05",
+   "orig": "Bún cá",
+   "sk": "Rybacia polievka s rezancami",
+   "popis": "Vyprážaná ryba, kôpor, rajčiny, zelené čili, jemne kyslý vývar",
+   "cena": 12,
+   "maso": "ryba",
+   "palivost": "1",
+   "porcia": "L",
+   "typ": "polievka",
+   "pozn": "",
+   "foto": [
+    "IMG_20261116_110637.jpg",
+    880,
+    1430,
+    1230,
+    1800
+   ],
+   "obrazok": "img/05-01.jpg"
+  },
+  {
+   "c": "06",
+   "orig": "Bún chả chan",
+   "sk": "Grilované bravčové v polievke (Hanoj)",
+   "popis": "Grilované bravčové plátky a fašírky v sladkokyslom vývare, ryžové rezance, zelenina",
+   "cena": 11,
+   "maso": "bravčové",
+   "palivost": "0",
+   "porcia": "L",
+   "typ": "polievka",
+   "pozn": "",
+   "foto": [
+    "IMG_20261116_110637.jpg",
+    525,
+    330,
+    855,
+    680
+   ],
+   "obrazok": "img/06-02.jpg"
+  },
+  {
+   "c": "11",
+   "orig": "Bò xào cần",
+   "sk": "Hovädzie restované so zelerom",
+   "popis": "Hovädzie plátky, stonkový zeler, rajčina, ryža",
+   "cena": 15.5,
+   "maso": "hovädzie",
+   "palivost": "0",
+   "porcia": "XL",
+   "typ": "wok",
+   "pozn": "",
+   "foto": [
+    "IMG_20261116_110720.jpg",
+    155,
+    920,
+    500,
+    1260
+   ],
+   "obrazok": "img/11-03.jpg"
+  },
+  {
+   "c": "15",
+   "orig": "Salát đậu phụ",
+   "sk": "Šalát s tofu",
+   "popis": "Vyprážané tofu, karambola, klíčky, bylinky, zelenina",
+   "cena": 9.5,
+   "maso": "bez mäsa",
+   "palivost": "0",
+   "porcia": "M",
+   "typ": "salat",
+   "pozn": "Dresing býva s rybacou omáčkou",
+   "foto": [
+    "IMG_20261116_110654.jpg",
+    430,
+    640,
+    695,
+    930
+   ],
+   "obrazok": "img/15-04.jpg"
+  },
+  {
+   "c": "38",
+   "orig": "Phở bò",
+   "sk": "Hovädzia polievka phở",
+   "popis": "Plátky hovädzieho, ryžové rezance, klíčky, koriander, limetka",
+   "cena": 10,
+   "maso": "hovädzie",
+   "palivost": "0",
+   "porcia": "M",
+   "typ": "polievka",
+   "pozn": "Klasika, istá voľba",
+   "foto": [
+    "IMG_20261116_110627.jpg",
+    125,
+    700,
+    560,
+    1180
+   ],
+   "obrazok": "img/38-05.jpg"
+  },
+  {
+   "c": "39",
+   "orig": "Phở gà",
+   "sk": "Kuracia polievka phở",
+   "popis": "Kuracie mäso, ryžové rezance, bylinky, zázvor, limetka",
+   "cena": 9,
+   "maso": "kuracie",
+   "palivost": "0",
+   "porcia": "M",
+   "typ": "polievka",
+   "pozn": "Najlacnejšie jedlo",
+   "foto": [
+    "IMG_20261116_110627.jpg",
+    1540,
+    620,
+    1990,
+    1080
+   ],
+   "obrazok": "img/39-06.jpg"
+  },
+  {
+   "c": "50",
+   "orig": "Bún chả cá",
+   "sk": "Polievka s rybacími karbonátkami",
+   "popis": "Rybacie karbonátky, rajčinový vývar, kôpor, zelené stonky, limetka",
+   "cena": 12,
+   "maso": "ryba",
+   "palivost": "1",
+   "porcia": "L",
+   "typ": "polievka",
+   "pozn": "",
+   "foto": [
+    "IMG_20261116_110637.jpg",
+    870,
+    920,
+    1230,
+    1270
+   ],
+   "obrazok": "img/50-07.jpg"
+  },
+  {
+   "c": "77",
+   "orig": "Bò xào quả đậu",
+   "sk": "Hovädzie so zelenými fazuľkami",
+   "popis": "Restované hovädzie, fazuľky, klíčky, uhorka, ryža",
+   "cena": 15.5,
+   "maso": "hovädzie",
+   "palivost": "0",
+   "porcia": "XL",
+   "typ": "wok",
+   "pozn": "",
+   "foto": [
+    "IMG_20261116_110712.jpg",
+    985,
+    620,
+    1440,
+    990
+   ],
+   "obrazok": "img/77-08.jpg"
+  },
+  {
+   "c": "79",
+   "orig": "(bez názvu)",
+   "sk": "Ryža s pečeným bravčovým (?)",
+   "popis": "Plátky pečeného bravčového s červeným okrajom (char siu), klíčky, bylinky, ryža",
+   "cena": 13.5,
+   "maso": "bravčové",
+   "palivost": "0",
+   "porcia": "L",
+   "typ": "wok",
+   "pozn": "Názov na fotke chýba, odhad podľa obrázka",
+   "foto": [
+    "IMG_20261116_110727.jpg",
+    1190,
+    1400,
+    1450,
+    1720
+   ],
+   "obrazok": "img/79-09.jpg"
+  },
+  {
+   "c": "81",
+   "orig": "(bez názvu)",
+   "sk": "Restované mäso v sladkej omáčke s ryžou (?)",
+   "popis": "Glazované mäso, klíčky, zelenina, ryža",
+   "cena": 10,
+   "maso": "kuracie alebo bravčové (?)",
+   "palivost": "0",
+   "porcia": "M",
+   "typ": "wok",
+   "pozn": "Názov chýba, spýtaj sa",
+   "foto": [
+    "IMG_20261116_110727.jpg",
+    1180,
+    920,
+    1460,
+    1250
+   ],
+   "obrazok": "img/81-10.jpg"
+  },
+  {
+   "c": "84",
+   "orig": "Bún nem",
+   "sk": "Ryžové rezance s vyprážanými závitkami",
+   "popis": "Jarné závitky (nem), rezance, šalát, bylinky, omáčka na zálievku",
+   "cena": 11,
+   "maso": "bravčové",
+   "palivost": "0",
+   "porcia": "M",
+   "typ": "bun",
+   "pozn": "",
+   "foto": [
+    "IMG_20261116_110647.jpg",
+    680,
+    1160,
+    945,
+    1460
+   ],
+   "obrazok": "img/84-11.jpg"
+  },
+  {
+   "c": "85",
+   "orig": "Bò xào … (?)",
+   "sk": "Restované hovädzie v hnedej omáčke",
+   "popis": "Hovädzie plátky v omáčke, klíčky, uhorka, ryža",
+   "cena": 15.5,
+   "maso": "hovädzie",
+   "palivost": "0",
+   "porcia": "XL",
+   "typ": "wok",
+   "pozn": "Názov nečitateľný",
+   "foto": [
+    "IMG_20261116_110712.jpg",
+    520,
+    570,
+    1010,
+    1000
+   ],
+   "obrazok": "img/85-12.jpg"
+  },
+  {
+   "c": "86",
+   "orig": "Vịt xào chua ngọt",
+   "sk": "Kačica na sladkokyslo",
+   "popis": "Restovaná kačica, sladkokyslá omáčka, klíčky, ryža",
+   "cena": 19.5,
+   "cena_neista": true,
+   "maso": "kačica",
+   "palivost": "0",
+   "porcia": "XL",
+   "typ": "wok",
+   "pozn": "Cena ťažko čitateľná",
+   "foto": [
+    "IMG_20261116_110720.jpg",
+    1000,
+    440,
+    1245,
+    690
+   ],
+   "obrazok": "img/86-13.jpg"
+  },
+  {
+   "c": "8?",
+   "poradie": 86.5,
+   "orig": "Tôm xào chua ngọt (?)",
+   "sk": "Krevety na sladkokyslo",
+   "popis": "Krevety v sladkokyslej omáčke, klíčky, ryža",
+   "cena": 16.5,
+   "maso": "krevety",
+   "palivost": "0",
+   "porcia": "XL",
+   "typ": "wok",
+   "pozn": "Číslo nečitateľné, susedí s č. 86",
+   "foto": [
+    "IMG_20261116_110720.jpg",
+    1225,
+    450,
+    1440,
+    720
+   ],
+   "obrazok": "img/8-14.jpg"
+  },
+  {
+   "c": "87",
+   "orig": "Bún chả bò (?)",
+   "sk": "Ryžové rezance s grilovaným hovädzím",
+   "popis": "Grilované hovädzie, rezance, zelenina, miska omáčky",
+   "cena": 12.5,
+   "maso": "hovädzie",
+   "palivost": "0",
+   "porcia": "L",
+   "typ": "bun",
+   "pozn": "",
+   "foto": [
+    "IMG_20261116_110647.jpg",
+    650,
+    350,
+    915,
+    560
+   ],
+   "obrazok": "img/87-15.jpg"
+  },
+  {
+   "c": "88",
+   "orig": "Vịt nướng",
+   "sk": "Grilovaná kačica s rezancami",
+   "popis": "Kačica grilovaná na drevenom uhlí, ryžové rezance, bylinky, omáčka na namáčanie",
+   "cena": 14,
+   "maso": "kačica",
+   "palivost": "0",
+   "porcia": "L",
+   "typ": "bun",
+   "pozn": "",
+   "foto": [
+    "IMG_20261116_110647.jpg",
+    360,
+    330,
+    650,
+    545
+   ],
+   "obrazok": "img/88-16.jpg"
+  },
+  {
+   "c": "89",
+   "orig": "Bún bò lá lốt (?)",
+   "sk": "Mäso v lístkoch lá lốt s rezancami",
+   "popis": "Grilované závitky z mletého hovädzieho a bravčového v lístkoch lá lốt, ryžové rezance, uhorka",
+   "cena": 12,
+   "maso": "hovädzie + bravčové",
+   "palivost": "0",
+   "porcia": "L",
+   "typ": "bun",
+   "pozn": "Názov zakrytý, odhad podľa fotky",
+   "foto": [
+    "IMG_20261116_110647.jpg",
+    100,
+    1230,
+    405,
+    1520
+   ],
+   "obrazok": "img/89-17.jpg"
+  },
+  {
+   "c": "90",
+   "orig": "Bún bò Nam Bộ",
+   "sk": "Južanské rezance s hovädzím",
+   "popis": "Hovädzie s ryžovými rezancami, veľa zeleniny, arašidy, klíčky, bylinky, rybacia omáčka",
+   "cena": 12,
+   "maso": "hovädzie",
+   "palivost": "0",
+   "porcia": "L",
+   "typ": "bun",
+   "pozn": "Najznámejšie jedlo podniku, bez vývaru",
+   "foto": [
+    "IMG_20261116_110702.jpg",
+    1035,
+    690,
+    1360,
+    1010
+   ],
+   "obrazok": "img/90-18.jpg"
+  },
+  {
+   "c": "91",
+   "orig": "Bún bò tofu",
+   "sk": "Rezance s hovädzím a tofu",
+   "popis": "Hovädzie, tofu, ryžové rezance, zelenina, bylinky",
+   "cena": 9.5,
+   "maso": "hovädzie + tofu",
+   "palivost": "0",
+   "porcia": "M",
+   "typ": "bun",
+   "pozn": "",
+   "foto": [
+    "IMG_20261116_110702.jpg",
+    725,
+    1170,
+    1030,
+    1490
+   ],
+   "obrazok": "img/91-19.jpg"
+  },
+  {
+   "c": "123",
+   "orig": "Miến ngan trộn",
+   "sk": "Sklené rezance s kačicou, bez vývaru",
+   "popis": "Plátky kačice, sklené (priesvitné) rezance, klíčky, zelenina",
+   "cena": 13.5,
+   "maso": "kačica",
+   "palivost": "0",
+   "porcia": "L",
+   "typ": "bun",
+   "pozn": "",
+   "foto": [
+    "IMG_20261116_110702.jpg",
+    1040,
+    230,
+    1370,
+    500
+   ],
+   "obrazok": "img/123-20.jpg"
+  },
+  {
+   "c": "124",
+   "orig": "Vịt xào",
+   "sk": "Restovaná kačica",
+   "popis": "Kačica, klíčky, bylinky, ryža",
+   "cena": 14.5,
+   "maso": "kačica",
+   "palivost": "0",
+   "porcia": "L",
+   "typ": "wok",
+   "pozn": "",
+   "foto": [
+    "IMG_20261116_110720.jpg",
+    730,
+    360,
+    995,
+    650
+   ],
+   "obrazok": "img/124-21.jpg"
+  },
+  {
+   "c": "125",
+   "orig": "Nem cuốn",
+   "sk": "Čerstvé letné závitky",
+   "popis": "Ryžový papier, krevety, rezance, bylinky; nevyprážané",
+   "cena": 9.5,
+   "maso": "krevety",
+   "palivost": "0",
+   "porcia": "S",
+   "typ": "predjedlo",
+   "pozn": "Ľahké, skôr predjedlo",
+   "foto": [
+    "IMG_20261116_110621.jpg",
+    1170,
+    640,
+    1840,
+    1230
+   ],
+   "obrazok": "img/125-22.jpg"
+  },
+  {
+   "c": "129",
+   "orig": "Bò xào su su (?)",
+   "sk": "Hovädzie s čajotou",
+   "popis": "Restované hovädzie so zeleninou, ryža",
+   "cena": 16.5,
+   "maso": "hovädzie",
+   "palivost": "0",
+   "porcia": "XL",
+   "typ": "wok",
+   "pozn": "",
+   "foto": [
+    "IMG_20261116_110720.jpg",
+    135,
+    400,
+    480,
+    720
+   ],
+   "obrazok": "img/129-23.jpg"
+  },
+  {
+   "c": "131",
+   "orig": "(nečitateľné)",
+   "sk": "Rezance s vyprážaným mäsom (?)",
+   "popis": "Vyprážané mäso alebo ryba, bylinky, šalát, rezance, miska omáčky",
+   "cena": 12.5,
+   "maso": "nejasné",
+   "palivost": "0",
+   "porcia": "L",
+   "typ": "bun",
+   "pozn": "Spýtaj sa",
+   "foto": [
+    "IMG_20261116_110647.jpg",
+    400,
+    1160,
+    680,
+    1440
+   ],
+   "obrazok": "img/131-24.jpg"
+  },
+  {
+   "c": "132",
+   "orig": "Bò xào dứa",
+   "sk": "Hovädzie s ananásom",
+   "popis": "Restované hovädzie, ananás, rajčina, ryža",
+   "cena": 15,
+   "maso": "hovädzie",
+   "palivost": "0",
+   "porcia": "XL",
+   "typ": "wok",
+   "pozn": "",
+   "foto": [
+    "IMG_20261116_110712.jpg",
+    1420,
+    630,
+    1860,
+    1000
+   ],
+   "obrazok": "img/132-25.jpg"
+  },
+  {
+   "c": "133",
+   "orig": "Bún đậu phụ (?)",
+   "sk": "Rezance s vyprážaným tofu",
+   "popis": "Vyprážané tofu, ryžové rezance, bylinky, miska omáčky",
+   "cena": 11.5,
+   "maso": "bez mäsa",
+   "palivost": "0",
+   "porcia": "M",
+   "typ": "bun",
+   "pozn": "Pre vegetariánov",
+   "foto": [
+    "IMG_20261116_110702.jpg",
+    720,
+    650,
+    1030,
+    1000
+   ],
+   "obrazok": "img/133-26.jpg"
+  },
+  {
+   "c": "135",
+   "orig": "Đậu phụ xào rau",
+   "sk": "Tofu restované so zeleninou",
+   "popis": "Tofu, zelenina, bylinky, ryža",
+   "cena": 10,
+   "maso": "bez mäsa",
+   "palivost": "0",
+   "porcia": "M",
+   "typ": "wok",
+   "pozn": "Pre vegetariánov",
+   "foto": [
+    "IMG_20261116_110702.jpg",
+    710,
+    190,
+    1040,
+    520
+   ],
+   "obrazok": "img/135-27.jpg"
+  },
+  {
+   "c": "136",
+   "orig": "Bún ngan",
+   "sk": "Kačacia polievka s rezancami",
+   "popis": "Kačica, ryžové rezance, klíčky, bylinky, červenkastý vývar",
+   "cena": 12,
+   "maso": "kačica",
+   "palivost": "1",
+   "porcia": "L",
+   "typ": "polievka",
+   "pozn": "",
+   "foto": [
+    "IMG_20261116_110627.jpg",
+    580,
+    600,
+    1060,
+    1000
+   ],
+   "obrazok": "img/136-28.jpg"
+  },
+  {
+   "c": "138",
+   "orig": "Bánh cuốn chả lá lốt",
+   "sk": "Ryžové rolky so závitkami lá lốt",
+   "popis": "Parené ryžové rolky, mäsové závitky v lístkoch lá lốt, bylinky, omáčka",
+   "cena": 16,
+   "maso": "hovädzie + bravčové",
+   "palivost": "0",
+   "porcia": "XL",
+   "typ": "banhcuon",
+   "pozn": "",
+   "foto": [
+    "IMG_20261116_110647.jpg",
+    375,
+    640,
+    660,
+    1010
+   ],
+   "obrazok": "img/138-29.jpg"
+  },
+  {
+   "c": "139",
+   "orig": "Bún chả (?)",
+   "sk": "Grilované bravčové fašírky s rezancami",
+   "popis": "Grilované fašírky, ryžové rezance, veľa byliniek, omáčka",
+   "cena": 13.5,
+   "maso": "bravčové",
+   "palivost": "0",
+   "porcia": "L",
+   "typ": "bun",
+   "pozn": "Názov nečitateľný",
+   "foto": [
+    "IMG_20261116_110647.jpg",
+    660,
+    760,
+    935,
+    1020
+   ],
+   "obrazok": "img/139-30.jpg"
+  },
+  {
+   "c": "140",
+   "orig": "Cơm thịt kho",
+   "sk": "Karamelizované bravčové s ryžou",
+   "popis": "Dusené bravčové v karamelovej omáčke, ryža, bylinky",
+   "cena": 12.5,
+   "maso": "bravčové",
+   "palivost": "0",
+   "porcia": "L",
+   "typ": "wok",
+   "pozn": "Sladkoslané, sýte",
+   "foto": [
+    "IMG_20261116_110727.jpg",
+    1160,
+    280,
+    1420,
+    670
+   ],
+   "obrazok": "img/140-31.jpg"
+  },
+  {
+   "c": "150",
+   "orig": "Bò nướng (?)",
+   "sk": "Grilované hovädzie s bylinkami",
+   "popis": "Grilované hovädzie, rezance, bylinky, miska omáčky",
+   "cena": 17.5,
+   "maso": "hovädzie",
+   "palivost": "0",
+   "porcia": "XL",
+   "typ": "bun",
+   "pozn": "Názov zakrytý",
+   "foto": [
+    "IMG_20261116_110647.jpg",
+    55,
+    270,
+    360,
+    530
+   ],
+   "obrazok": "img/150-32.jpg"
+  },
+  {
+   "c": "151",
+   "orig": "Bún tôm",
+   "sk": "Krevetová polievka s rezancami",
+   "popis": "Veľké krevety, ryžové rezance, klíčky, bylinky, limetka",
+   "cena": 14,
+   "maso": "krevety",
+   "palivost": "0–1",
+   "porcia": "L",
+   "typ": "polievka",
+   "pozn": "",
+   "foto": [
+    "IMG_20261116_110637.jpg",
+    870,
+    400,
+    1230,
+    720
+   ],
+   "obrazok": "img/151-33.jpg"
+  },
+  {
+   "c": "152",
+   "orig": "Bò xào húng",
+   "sk": "Hovädzie s bazalkou",
+   "popis": "Restované hovädzie, thajská bazalka, mrkva, ryža",
+   "cena": 16.5,
+   "maso": "hovädzie",
+   "palivost": "0",
+   "porcia": "XL",
+   "typ": "wok",
+   "pozn": "",
+   "foto": [
+    "IMG_20261116_110720.jpg",
+    465,
+    350,
+    720,
+    650
+   ],
+   "obrazok": "img/152-34.jpg"
+  },
+  {
+   "c": "155",
+   "orig": "Bún tôm xào",
+   "sk": "Rezance s restovanými krevetami",
+   "popis": "Krevety, ryžové rezance, uhorka, klíčky",
+   "cena": 14,
+   "maso": "krevety",
+   "palivost": "0",
+   "porcia": "L",
+   "typ": "bun",
+   "pozn": "",
+   "foto": [
+    "IMG_20261116_110702.jpg",
+    1030,
+    1210,
+    1335,
+    1480
+   ],
+   "obrazok": "img/155-35.jpg"
+  },
+  {
+   "c": "158",
+   "orig": "Bò trộn thập cẩm",
+   "sk": "Miešaný šalát s hovädzím",
+   "popis": "Hovädzie, karambola, mrkva, bylinky, zelenina",
+   "cena": 13.5,
+   "maso": "hovädzie",
+   "palivost": "0",
+   "porcia": "L",
+   "typ": "salat",
+   "pozn": "",
+   "foto": [
+    "IMG_20261116_110654.jpg",
+    430,
+    1090,
+    690,
+    1360
+   ],
+   "obrazok": "img/158-36.jpg"
+  },
+  {
+   "c": "159",
+   "orig": "Ngan trộn thập cẩm",
+   "sk": "Miešaný šalát s kačicou",
+   "popis": "Kačica, zelenina, klíčky, bylinky",
+   "cena": 13.5,
+   "maso": "kačica",
+   "palivost": "0",
+   "porcia": "L",
+   "typ": "salat",
+   "pozn": "",
+   "foto": [
+    "IMG_20261116_110654.jpg",
+    690,
+    1100,
+    970,
+    1360
+   ],
+   "obrazok": "img/159-37.jpg"
+  },
+  {
+   "c": "160",
+   "orig": "Bánh cuốn tôm",
+   "sk": "Ryžové rolky s krevetami",
+   "popis": "Parené ryžové rolky, krevety, bylinky, miska omáčky",
+   "cena": 14.5,
+   "maso": "krevety",
+   "palivost": "0",
+   "porcia": "L",
+   "typ": "banhcuon",
+   "pozn": "",
+   "foto": [
+    "IMG_20261116_110647.jpg",
+    100,
+    740,
+    370,
+    1050
+   ],
+   "obrazok": "img/160-38.jpg"
+  },
+  {
+   "c": "168",
+   "orig": "Bò lúc lắc",
+   "sk": "Hovädzie kocky „trasené“ na woku",
+   "popis": "Kocky hovädzieho, paprika, cibuľa, červená ryža, šalát",
+   "cena": 16.5,
+   "maso": "hovädzie",
+   "palivost": "0–1",
+   "porcia": "XL",
+   "typ": "wok",
+   "pozn": "",
+   "foto": [
+    "IMG_20261116_110712.jpg",
+    30,
+    530,
+    480,
+    990
+   ],
+   "obrazok": "img/168-39.jpg"
+  },
+  {
+   "c": "195",
+   "orig": "Bánh cuốn bò nướng",
+   "sk": "Ryžové rolky s grilovaným hovädzím",
+   "popis": "Grilované hovädzie, parené ryžové rolky, bylinky, miska omáčky",
+   "cena": 20,
+   "maso": "hovädzie",
+   "palivost": "0",
+   "porcia": "XL",
+   "typ": "banhcuon",
+   "pozn": "Najdrahšie jedlo",
+   "foto": [
+    "IMG_20261116_110702.jpg",
+    730,
+    1600,
+    1025,
+    1970
+   ],
+   "obrazok": "img/195-40.jpg"
+  },
+  {
+   "c": "196",
+   "orig": "Bánh cuốn vịt",
+   "sk": "Ryžové rolky s kačicou",
+   "popis": "Kačica, parené ryžové rolky, bylinky, omáčka",
+   "cena": 16.5,
+   "maso": "kačica",
+   "palivost": "0",
+   "porcia": "XL",
+   "typ": "banhcuon",
+   "pozn": "",
+   "foto": [
+    "IMG_20261116_110647.jpg",
+    690,
+    1590,
+    950,
+    1990
+   ],
+   "obrazok": "img/196-41.jpg"
+  },
+  {
+   "c": "198",
+   "orig": "Tôm trộn thập cẩm",
+   "sk": "Miešaný šalát s krevetami",
+   "popis": "Krevety, zelenina, klíčky, bylinky",
+   "cena": 14.5,
+   "maso": "krevety",
+   "palivost": "0",
+   "porcia": "L",
+   "typ": "salat",
+   "pozn": "",
+   "foto": [
+    "IMG_20261116_110654.jpg",
+    700,
+    640,
+    980,
+    950
+   ],
+   "obrazok": "img/198-42.jpg"
+  },
+  {
+   "c": "199",
+   "orig": "Cơm trộn",
+   "sk": "Ryžový tanier s hovädzím steakom",
+   "popis": "Plátky hovädzieho, grilovaná cuketa alebo baklažán, ryža, bylinky, omáčka",
+   "cena": 17.5,
+   "maso": "hovädzie",
+   "palivost": "0",
+   "porcia": "XL",
+   "typ": "wok",
+   "pozn": "",
+   "foto": [
+    "IMG_20261116_110720.jpg",
+    160,
+    1440,
+    510,
+    1850
+   ],
+   "obrazok": "img/199-43.jpg"
+  },
+  {
+   "c": "—",
+   "orig": "Bánh xèo",
+   "sk": "Chrumkavá kurkumová palacinka",
+   "popis": "Plnená palacinka, bylinky a šalát na zabalenie, omáčka na namáčanie",
+   "cena": 9.5,
+   "maso": "bravčové + krevety",
+   "palivost": "0",
+   "porcia": "M",
+   "typ": "predjedlo",
+   "pozn": "Bez čísla",
+   "foto": [
+    "IMG_20261116_110621.jpg",
+    70,
+    650,
+    640,
+    1330
+   ],
+   "obrazok": "img/x-44.jpg"
+  },
+  {
+   "c": "—",
+   "orig": "Salát tôm",
+   "sk": "Krevetový šalát na chrumkavom krekri",
+   "popis": "Krevety, zelenina, kokos (?), bylinky, krekr",
+   "cena": 19.8,
+   "cena_neista": true,
+   "maso": "krevety",
+   "palivost": "0",
+   "porcia": "XL",
+   "typ": "salat",
+   "pozn": "Bez čísla, cena nejasná",
+   "foto": [
+    "IMG_20261116_110621.jpg",
+    650,
+    550,
+    1180,
+    1220
+   ],
+   "obrazok": "img/x-45.jpg"
+  }
+ ]
+}
