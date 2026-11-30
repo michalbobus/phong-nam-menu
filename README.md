@@ -2,7 +2,7 @@
 
 Neoficiálny slovenský preklad menu vietnamského bistra Phong Nam (trhovisko Miletičova, Bratislava). Menu je spracované z 9 fotiek, ktoré boli odfotené 16. 11. 2026 na stene bistra.
 
-- **Web:** priečinok [docs/](docs/), publikovaný cez GitHub Pages. Obsahuje karty jedál s obrázkami, tabuľku, filtre a slovníček.
+- **Web:** https://michalbobus.github.io/phong-nam-menu/ (priečinok [docs/](docs/), GitHub Pages). Obsahuje karty jedál s obrázkami, tabuľku, filtre a slovníček.
 - **Dokument:** [export/phong_nam_menu.pdf](export/phong_nam_menu.pdf) a [export/phong_nam_menu.docx](export/phong_nam_menu.docx).
 - **Údaje:** [data/menu.json](data/menu.json) je jediný zdroj pravdy pre web aj Word.
 
