@@ -67,6 +67,19 @@ Je to jeden statický súbor `index.html` bez buildu a bez knižníc, ktorý na�
 
 Lokálny náhľad: `cd docs && python -m http.server 8931 --bind 127.0.0.1` (port 8765 je obsadený iným projektom).
 
+### Vyhľadávače (SEO) – `tools/vytvor_seo.py`
+
+Cieľ: aby web našiel Google, Bing aj Seznam pri hľadaní „phong nam menu“, „phong nam miletičova“ a podobne.
+
+- **Hlavička** `index.html`: titulok a popis s kľúčovými slovami (Phong Nam, menu, Miletičova, Bratislava, vietnamské), `canonical`, Open Graph s absolútnou adresou obrázka, `robots: index, follow`.
+- **Predvykreslené menu:** skript vloží karty všetkých jedál priamo do HTML medzi `<!--JEDLA-->` a `<!--/JEDLA-->`. Vyhľadávač tak vidí celé menu aj bez JavaScriptu. JavaScript ich po načítaní `menu.json` prekreslí rovnakým kódom. Ak sa zmení vzhľad karty v JS (`karta()`), treba rovnako upraviť `karta()` v skripte.
+- **Štruktúrované dáta** schema.org (`WebPage` + `Restaurant` + `Menu` s `MenuSection`/`MenuItem` a cenami) medzi `<!--JSONLD-->` a `<!--/JSONLD-->`. Stránka je v nich označená ako stránka *o* bistre, nie ako stránka bistra.
+- **`docs/sitemap.xml`** s adresou stránky a obrázkami jedál. `robots.txt` v podpriečinku `github.io/phong-nam-menu/` vyhľadávače ignorujú (musí byť v koreni domény), preto sa sitemap odosiela ručne.
+- **Po prvom zverejnení:** pridať web do [Google Search Console](https://search.google.com/search-console) (vlastníctvo typu *predpona adresy URL*, overenie súborom HTML do `docs/`), odoslať `sitemap.xml` a požiadať o indexovanie. To isté v [Bing Webmaster Tools](https://www.bing.com/webmasters) (dá sa importovať z Google). Seznam: [search.seznam.cz/pridat-stranku](https://search.seznam.cz/pridat-stranku).
+- **Odkazy zvonka** pomáhajú najviac: zdieľanie na Facebooku, Reddite (r/Bratislava), v recenzii na Google Mapách a pod.
+
+Kontrola: [Rich Results Test](https://search.google.com/test/rich-results) a [validator.schema.org](https://validator.schema.org/).
+
 ## 7. Publikovanie
 
 GitHub Pages z vetvy `main`, priečinok `/docs`. Súbor `docs/.nojekyll` vypne spracovanie cez Jekyll.
@@ -74,6 +87,6 @@ GitHub Pages z vetvy `main`, priečinok `/docs`. Súbor `docs/.nojekyll` vypne s
 ## 8. Zmena menu
 
 1. Uprav `data/menu.json`. Pri novom jedle pridaj aj `foto` so súradnicami.
-2. `python tools/orez_fotiek.py` a `python tools/vytvor_docx.py`.
+2. `python tools/orez_fotiek.py`, `python tools/vytvor_seo.py` a `python tools/vytvor_docx.py`.
 3. Aktualizuj dokument v Claude a znova exportuj PDF.
 4. Commit a push na `main`.

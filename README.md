@@ -13,6 +13,7 @@ Postup spracovania a skripty sú opísané v [DOKUMENTACIA.md](DOKUMENTACIA.md).
 ```
 data/menu.json          zdroj: 46 jedál + súradnice výrezov z fotiek
 tools/orez_fotiek.py    vyreže obrázky jedál → docs/img/, skopíruje údaje → docs/menu.json
+tools/vytvor_seo.py     predvykreslí menu do HTML, JSON-LD a sitemap pre vyhľadávače
 tools/vytvor_docx.py    vytvorí export/phong_nam_menu.docx z data/menu.json
 docs/                   statický web (index.html, menu.json, img/)
 export/                 PDF (export z dokumentu v Claude) a Word
@@ -23,6 +24,7 @@ fotky menu/             pôvodné fotky (nie sú v repozitári, pozri .gitignore
 
 ```
 python tools/orez_fotiek.py      # po zmene data/menu.json
+python tools/vytvor_seo.py       # potom: menu do HTML pre vyhľadávače
 python tools/vytvor_docx.py      # nový Word
 cd docs && python -m http.server 8931 --bind 127.0.0.1   # náhľad webu
 ```
